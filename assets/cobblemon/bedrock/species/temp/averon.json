@@ -1,0 +1,26 @@
+
+{
+  "species": "cobblemon:averon",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:substitute",
+      "model": "cobblemon:cutout.geo",
+      "texture": "cobblemon:textures/pokemon/temp/averi.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+	"layers": [
+			{
+			  "name": "shinyoverlay",
+			  "emissive": true,
+			  "texture": "cobblemon:textures/pokemon/temp/shiny.png"
+			}
+		]
+    }
+  ]
+}
