@@ -21,6 +21,25 @@
 			  "texture": "cobblemon:textures/pokemon/temp/shiny.png"
 			}
 		]
+    },
+    {
+      "aspects": ["flaming"],
+      "poser": "cobblemon:substitute",
+      "model": "cobblemon:cutout.geo",
+      "texture": "cobblemon:textures/pokemon/temp/elpipas_flaming.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+	"layers": [
+			{
+			  "name": "shinyoverlay",
+			  "emissive": true,
+			  "texture": "cobblemon:textures/pokemon/temp/shiny.png"
+			}
+		]
     }
   ]
 }
